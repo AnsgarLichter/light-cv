@@ -28,6 +28,7 @@ To use the CV you have to install the font awesome fonts for the icons to work. 
     - `date`: start and end date of this entry, e. g. 2020 - 2022
     - `location`: describes where you worked, e. g. London, UK
     - `logo`: path to the logo of this entry
+    - `link`: URL to the project website
     - ``description`: description what you have done - normally supplied as a list
 
 ## Customization
